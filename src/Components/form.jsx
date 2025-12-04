@@ -27,7 +27,7 @@ const Form = () => {
         formData.append("feature", feature);
 
         try {
-            await axios.post("http://localhost:3000/add-product", formData, {
+            await axios.post("https://github.com/divyanshrai2002/BlogApp-backend/add-product", formData, {
                 headers: {
                     "Content-Type": "multipart/form-data",
                     "Authorization": `Bearer ${localStorage.getItem("token")}`

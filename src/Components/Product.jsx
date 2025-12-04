@@ -12,7 +12,7 @@ const Product = () => {
         try {
             const token = localStorage.getItem("token");
 
-            await axios.delete(`http://localhost:3000/delete/${id}`, {
+            await axios.delete(`https://github.com/divyanshrai2002/BlogApp-backend/delete/${id}`, {
                 headers: { Authorization: `Bearer ${token}` },
             });
 
@@ -29,7 +29,7 @@ const Product = () => {
             try {
                 const token = localStorage.getItem("token");
 
-                const res = await axios.get("http://localhost:3000/products", {
+                const res = await axios.get("https://github.com/divyanshrai2002/BlogApp-backend/products", {
                     headers: { Authorization: `Bearer ${token}` },
                 });
 
@@ -74,7 +74,7 @@ const Product = () => {
                     <div key={product.id} className="product-card">
                         {product.product_photo && (
                             <img
-                                src={`http://localhost:3000/uploads/${product.product_photo}`}
+                                src={`https://github.com/divyanshrai2002/BlogApp-backend/uploads/${product.product_photo}`}
                                 alt={product.product_name}
                                 className="product-image"
                             />

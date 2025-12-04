@@ -6,7 +6,7 @@ import { jwtDecode } from "jwt-decode";
 
 // Create axios instance ONCE
 const api = axios.create({
-    baseURL: "http://localhost:3000",
+    baseURL: "https://github.com/divyanshrai2002/BlogApp-backend",
 });
 const token = localStorage.getItem("token");
 // Add interceptor ONCE

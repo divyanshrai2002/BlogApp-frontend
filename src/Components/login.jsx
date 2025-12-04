@@ -30,7 +30,7 @@ const Login = () => {
         }
 
         axios
-            .post("http://localhost:3000/login", formData)
+            .post("https://github.com/divyanshrai2002/BlogApp-backend/login", formData)
             .then((res) => {
                 console.log(res.data);
 

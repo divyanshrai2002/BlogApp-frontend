@@ -28,7 +28,7 @@ const Register = () => {
         }
 
         try {
-            const res = await fetch("http://localhost:3000/send-otp", {
+            const res = await fetch("https://github.com/divyanshrai2002/BlogApp-backend/send-otp", {
 
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
@@ -51,7 +51,7 @@ const Register = () => {
         }
 
         try {
-            const res = await fetch("http://localhost:3000/verify-otp", {
+            const res = await fetch("https://github.com/divyanshrai2002/BlogApp-backend/verify-otp", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ email: formData.email, otp: formData.otp })
@@ -76,7 +76,7 @@ const Register = () => {
         }
 
         try {
-            const res = await fetch("http://localhost:3000/register", {
+            const res = await fetch("https://github.com/divyanshrai2002/BlogApp-backend/register", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(formData)
