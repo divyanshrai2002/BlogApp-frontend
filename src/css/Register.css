@@ -1,0 +1,66 @@
+/* outer container */
+.register-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: #f3f4f6; */
+}
+
+/* form box */
+.register-box {
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    background: #d6d2d2;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+/* heading */
+.register-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* input fields */
+.register-box input {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border 0.2s ease;
+}
+
+.register-box input:focus {
+    border: 1px solid #2563eb;
+    outline: none;
+}
+
+
+
+.register-box button {
+    padding: 12px;
+    border: none;
+    background: #0d0d0d;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s ease;
+}
+
+*/ */ .register-box button:hover {
+    background: #1eaf42;
+}
+
+.role-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /* space between Customer & Admin */
+}

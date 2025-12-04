@@ -1,0 +1,92 @@
+/* Center the login box on page */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: #c7c3c3; */
+    font-family: Arial, sans-serif;
+
+}
+
+/* Box card */
+.login-box {
+    background: #d6d2d2;
+    padding: 35px 40px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Error message */
+.error {
+    background: #ffdddd;
+    color: #d60000;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-left: 5px solid red;
+    border-radius: 6px;
+}
+
+/* Input groups */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 4px rgba(74, 144, 226, 0.5);
+}
+
+/* Login button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #181818;
+    color: rgb(236, 234, 234);
+
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2e6b41;
+}
+
+.forgotbtn {
+    background: none;
+    border: none;
+    color: #007bff;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 0;
+}
+
+.forgotbtn:hover {
+    color: #c71830;
+}
