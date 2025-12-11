@@ -28,19 +28,21 @@ const Register = () => {
         }
 
         try {
-            const res = await fetch("https://github.com/divyanshrai2002/BlogApp-backend/send-otp", {
-
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ email: formData.email })
-            });
+            const res = await fetch(
+                "https://blogapp-backend-production-859b.up.railway.app/send-otp",
+                {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ email: formData.email })
+                }
+            );
             const data = await res.json();
             setMsg(data.message || (res.ok ? "OTP sent" : "Failed to send OTP"));
 
             if (res.ok && data.success) setOtpSent(true);
         } catch (error) {
             setMsg("Server error while sending OTP");
-            console.log(error)
+            console.log(error);
         }
     };
 
@@ -51,11 +53,14 @@ const Register = () => {
         }
 
         try {
-            const res = await fetch("https://github.com/divyanshrai2002/BlogApp-backend/verify-otp", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ email: formData.email, otp: formData.otp })
-            });
+            const res = await fetch(
+                "https://blogapp-backend-production-859b.up.railway.app/verify-otp",
+                {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ email: formData.email, otp: formData.otp })
+                }
+            );
 
             const data = await res.json();
             setMsg(data.message || (res.ok ? "OTP verified" : "Invalid OTP"));
@@ -63,7 +68,7 @@ const Register = () => {
             if (res.ok && data.success) setOtpVerified(true);
         } catch (error) {
             setMsg("OTP verification failed");
-            console.log(error)
+            console.log(error);
         }
     };
 
@@ -76,11 +81,14 @@ const Register = () => {
         }
 
         try {
-            const res = await fetch("https://github.com/divyanshrai2002/BlogApp-backend/register", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(formData)
-            });
+            const res = await fetch(
+                "https://blogapp-backend-production-859b.up.railway.app/register",
+                {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(formData)
+                }
+            );
 
             const data = await res.json();
             setMsg(data.message || "Registration response received");
@@ -93,9 +101,9 @@ const Register = () => {
                 password: "",
                 otp: ""
             });
-
         } catch (error) {
-            setMsg("Registration failed", error);
+            setMsg("Registration failed");
+            console.log(error);
         }
     };
 
